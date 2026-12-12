@@ -1,0 +1,52 @@
+:root{--ink:#17302e;--green:#185d54;--line:#cbd3c8;--paper:#f6f6ee}
+*{box-sizing:border-box}
+body{max-width:1320px;margin:auto;padding:0 clamp(20px,6vw,86px);background:var(--paper);color:var(--ink);font-family:Inter,"PingFang SC",Arial,sans-serif}
+header,footer,nav,.filters{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:16px;padding:25px 0;border-bottom:1px solid var(--line)}
+nav,.filters{gap:clamp(12px,2.5vw,36px)}
+a{color:inherit;text-underline-offset:4px}
+nav a,.brand,.action{text-decoration:none}
+a:hover{text-decoration:underline}
+.brand{font:600 23px Georgia,serif;letter-spacing:-1px}
+nav,footer{font-size:14px}
+button{font:inherit;cursor:pointer;color:inherit}
+#language{background:transparent;border:1px solid #889f92;border-radius:20px;padding:6px 14px}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:5%;padding:clamp(42px,6vw,84px) 0}
+.kicker{color:var(--green);font-weight:650;font-size:14px;letter-spacing:.07em}
+h1,h2,h3,.year{font-family:"STIX Two Text",Georgia,"Songti SC",serif;font-weight:400}
+h1{font-size:clamp(56px,6vw,86px);line-height:1.05;letter-spacing:-.055em;margin:18px 0}
+.role{font-size:18px;color:var(--green)}
+.bio{max-width:39em;line-height:1.9;margin:24px 0;color:#435553}
+.action{display:inline-block;background:var(--ink);color:white;padding:11px 19px;border-radius:3px;font-size:14px}
+figure{position:relative;margin:0;height:clamp(275px,27vw,360px);overflow:hidden;background:#123937}
+canvas{width:100%;height:100%;display:block}
+#papers{padding-top:28px;border-top:2px solid var(--ink);scroll-margin-top:15px}
+h2{font-size:clamp(30px,3vw,42px);margin:0 0 18px}
+.filters{gap:8px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);border-radius:22px;background:transparent;padding:7px 15px;font-size:14px}
+.filters button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.legend,footer{font-size:13px;color:#526560}
+article{display:grid;grid-template-columns:minmax(72px,10%) 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+article p{margin:5px 0;line-height:1.5;color:#485952;font-size:14px}
+.year{color:var(--green);font-size:21px}
+h3{margin:0 0 8px;font-size:clamp(20px,2vw,26px);line-height:1.27}
+h3 a{text-decoration:none}
+h3 a:hover{color:var(--green)}
+footer{margin-top:36px;border-top:1px solid var(--line);border-bottom:0}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:26px}figure{height:175px}header{flex-wrap:wrap;padding:18px 0}nav{flex-wrap:wrap}.bio{margin:18px 0}article{grid-template-columns:1fr;gap:6px}.year{font-size:16px}footer{flex-wrap:wrap}}
+
+.group-section{border-top:2px solid var(--ink);padding:28px 0 38px;scroll-margin-top:15px}
+#papers{padding-bottom:38px}
+.research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,45px)}
+.research-grid h3{font-size:23px}
+.research-grid p{line-height:1.8;color:#435553;margin:10px 0}
+.research-grid a{font-size:14px;color:var(--green)}
+.members,.alumni-list{list-style:none;padding:0;margin:0}
+.members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.members li,.alumni-list li{border-top:1px solid var(--line);padding:15px 0}
+.alumni-list li{display:grid;grid-template-columns:1fr 1fr 2.5fr;gap:16px;line-height:1.6}
+.alumni-list span{color:#435553}
+@media(max-width:760px){
+  .research-grid{grid-template-columns:1fr}
+  .alumni-list li{grid-template-columns:1fr;gap:3px}
+}
