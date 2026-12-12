@@ -69,36 +69,3 @@ for (const button of categoryButtons) button.addEventListener('click', () => {
   render();
 });
 render();
-
-// Decorative streamlines, drawn in fixed design coordinates.
-function drawFlow() {
-  const canvas = document.querySelector('#flow');
-  const width = canvas.clientWidth;
-  const height = canvas.clientHeight;
-  if (!width || !height) return;
-  const scale = Math.min(devicePixelRatio || 1, 2);
-  canvas.width = width * scale;
-  canvas.height = height * scale;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-  ctx.scale(canvas.width / 480, canvas.height / 320);
-  const colors = ['#8ab9a1', '#bdd5ad', '#69a698', '#d6b483'];
-  for (let band = -80; band < 120; band++) {
-    ctx.beginPath();
-    for (let x = -260; x <= 740; x += 3) {
-      const y = band * 4.1;
-      const dx = x - 276, dy = y - 152;
-      const angle = 3.15 * Math.exp(-(dx * dx + dy * dy) / 15800);
-      const px = 276 + dx * Math.cos(angle) - dy * Math.sin(angle);
-      const py = 152 + dx * Math.sin(angle) + dy * Math.cos(angle);
-      const cy = py + 14 * Math.sin(px / 78 + band / 22);
-      if (x === -260) ctx.moveTo(px, cy);
-      else ctx.lineTo(px, cy);
-    }
-    ctx.strokeStyle = colors[Math.abs(Math.floor(band / 11)) % colors.length];
-    ctx.lineWidth = band % 13 === 0 ? 1.65 : 0.75;
-    ctx.stroke();
-  }
-}
-drawFlow();
-window.addEventListener('resize', drawFlow);
