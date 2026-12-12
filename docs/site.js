@@ -57,6 +57,12 @@ function render() {
     if (category === 'selected') return paper.selected;
     return category === 'teaching' ? paper.teaching : !paper.teaching;
   });
+  if (category === 'selected') {
+    const unranked = Number.MAX_SAFE_INTEGER;
+    visible.sort((first, second) =>
+      (first.selectedOrder ?? unranked) - (second.selectedOrder ?? unranked)
+    );
+  }
   list.replaceChildren(...visible.map(publicationRow));
 }
 

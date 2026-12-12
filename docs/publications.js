@@ -18,9 +18,11 @@ const publications = [
   {
     "title": "External dissipation controls propulsion and chirality of a flagellated bacterium through interfacial mobility",
     "authors": "C Yuan, X Wang*, B K Zhang*",
-    "journal": "Phys. Rev. E (2026)",
+    "journal": "Phys. Rev. E 114(6), 065409 (2026)",
     "year": 2026,
-    "status": "accepted",
+    "status": "published",
+    "selected": true,
+    "selectedOrder": 3,
     "doi": "10.1103/zc35-hb3p"
   },
   {
@@ -37,6 +39,7 @@ const publications = [
     "year": 2026,
     "status": "published",
     "selected": true,
+    "selectedOrder": 1,
     "doi": "10.1103/ww6w-f94m"
   },
   {
@@ -46,6 +49,7 @@ const publications = [
     "year": 2025,
     "status": "published",
     "selected": true,
+    "selectedOrder": 2,
     "doi": "10.1126/sciadv.aea0786"
   },
   {
@@ -55,6 +59,7 @@ const publications = [
     "year": 2024,
     "status": "published",
     "selected": true,
+    "selectedOrder": 4,
     "doi": "10.1017/jfm.2024.725"
   },
   {
@@ -85,6 +90,7 @@ const publications = [
     "year": 2023,
     "status": "published",
     "selected": true,
+    "selectedOrder": 5,
     "doi": "10.1021/acs.macromol.2c01368"
   },
   {
@@ -115,6 +121,7 @@ const publications = [
     "year": 2021,
     "status": "published",
     "selected": true,
+    "selectedOrder": 6,
     "doi": "10.1073/pnas.2100145118"
   },
   {
